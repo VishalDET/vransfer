@@ -1,0 +1,6 @@
+{
+  "name": "LAN File and Message Transfer",
+  "description": "Securely transfer files and messages across devices on the same local network, offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
